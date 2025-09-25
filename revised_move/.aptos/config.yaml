@@ -1,0 +1,14 @@
+---
+profiles:
+  cupcake:
+    network: Testnet
+    private_key: ed25519-priv-0xd589c6ef2e3c508e540d2331bd43d476a47d5db613247662874809fdfef05248
+    public_key: ed25519-pub-0xbf0c0b25a3f54d4ef5611ce4daad2dacde60f26a4309849033332171bf1c9e16
+    account: 528720dd8dd1a9bd4e564c0a2e8eb7992e9813e5c7482b023b6732638a613add
+    rest_url: "https://fullnode.testnet.aptoslabs.com"
+  default:
+    private_key: ed25519-priv-0xbd113afdd692edacc2bf45ce0e4a22cff0ffed462f302ef6187fb7f1115ef54d
+    public_key: ed25519-pub-0x9c7893cda4c6af9829f3ca966e86b7919b1359dfdb9f04295ba8248d2f7aae24
+    account: 0e3b7758bf1f1e7f7c90983ff893701a86a88eae8767b8457476962976778d26
+    rest_url: "https://fullnode.testnet.aptoslabs.com"
+    faucet_url: "https://faucet.testnet.aptoslabs.com"
